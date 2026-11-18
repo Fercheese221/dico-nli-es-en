@@ -1,0 +1,12 @@
+# datos: revisar la licencia antes de subirlos
+data/*.csv
+# embeddings pesados (se regeneran con el notebook)
+results/frozen/*.npz
+# basura de Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+# pesos de modelos
+*.pt
+*.safetensors
