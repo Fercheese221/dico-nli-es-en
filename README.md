@@ -128,5 +128,5 @@ son ≈ 1 min (0,13 s por paso).
 
 ## Créditos
 
-Autoría: [nombre del autor], Facultad de Ciencias, UNAM. Modelo base: BETO (Cañete et al.). Scorer y datos: organizadores de
+Autoría: Fernando Tapia Martínez - Adam Edmundo León Navarrete, Instituto de Investigaciones en Matemáticas Aplicadas y en Sistemas, UNAM. Modelo base: BETO (Cañete et al.). Scorer y datos: organizadores de
 SemEval-2027 Tarea 2 (consulta el sitio de la tarea para la licencia y la forma de citar el conjunto de datos).
