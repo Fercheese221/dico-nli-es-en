@@ -10,3 +10,24 @@ __pycache__/
 # pesos de modelos
 *.pt
 *.safetensors
+
+
+
+# Jupyter / Anaconda
+.virtual_documents/
+Untitled*.ipynb
+# Spyder y editores
+.spyproject/
+.vscode/
+.idea/
+# entornos creados dentro del proyecto (conda create -p ./env)
+env/
+envs/
+.conda/
+# sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+# paquetes
+*.egg-info/
+anaconda_projects/
